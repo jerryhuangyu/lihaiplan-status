@@ -1,7 +1,7 @@
 url: https://auth.jenlihai.website/healthz
-status: down
-code: 530
-responseTime: 61
-lastUpdated: 2026-12-07T09:06:15.868Z
+status: up
+code: 200
+responseTime: 600
+lastUpdated: 2026-12-07T22:45:56.319Z
 startTime: 2026-08-15T17:11:33.705Z
 generator: Upptime <https://github.com/upptime/upptime>
