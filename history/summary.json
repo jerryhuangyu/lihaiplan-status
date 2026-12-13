@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/drafts.jenlihai.website.ico",
     "slug": "讀取一份真實計畫",
     "status": "down",
-    "uptime": "83.03%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "83.69%",
-    "uptimeMonth": "47.53%",
-    "uptimeYear": "83.03%",
+    "uptime": "83.00%",
+    "uptimeDay": "95.59%",
+    "uptimeWeek": "83.06%",
+    "uptimeMonth": "47.38%",
+    "uptimeYear": "83.00%",
     "time": 790,
     "timeDay": 290,
     "timeWeek": 460,
@@ -53,7 +53,7 @@
       "2026-12-07": 820,
       "2026-12-11": 43,
       "2026-12-10": 781,
-      "2026-12-13": 1
+      "2026-12-13": 64
     }
   },
   {
@@ -62,11 +62,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/plan.jenlihai.website.ico",
     "slug": "api",
     "status": "down",
-    "uptime": "83.25%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "83.69%",
-    "uptimeMonth": "47.53%",
-    "uptimeYear": "83.25%",
+    "uptime": "83.22%",
+    "uptimeDay": "95.60%",
+    "uptimeWeek": "83.07%",
+    "uptimeMonth": "47.38%",
+    "uptimeYear": "83.22%",
     "time": 596,
     "timeDay": 271,
     "timeWeek": 430,
@@ -107,7 +107,7 @@
       "2026-12-07": 820,
       "2026-12-11": 43,
       "2026-12-10": 781,
-      "2026-12-13": 0
+      "2026-12-13": 63
     }
   },
   {
@@ -116,11 +116,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/auth.jenlihai.website.ico",
     "slug": "登入",
     "status": "down",
-    "uptime": "83.25%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "83.70%",
-    "uptimeMonth": "47.53%",
-    "uptimeYear": "83.25%",
+    "uptime": "83.22%",
+    "uptimeDay": "95.62%",
+    "uptimeWeek": "83.07%",
+    "uptimeMonth": "47.39%",
+    "uptimeYear": "83.22%",
     "time": 588,
     "timeDay": 259,
     "timeWeek": 438,
@@ -161,7 +161,7 @@
       "2026-12-07": 820,
       "2026-12-11": 43,
       "2026-12-10": 780,
-      "2026-12-13": 0
+      "2026-12-13": 63
     }
   }
 ]
