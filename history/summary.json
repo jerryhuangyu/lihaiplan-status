@@ -4,16 +4,16 @@
     "url": "https://drafts.jenlihai.website/d/5c5fg2jasp2h",
     "icon": "https://icons.duckduckgo.com/ip3/drafts.jenlihai.website.ico",
     "slug": "讀取一份真實計畫",
-    "status": "down",
-    "uptime": "83.00%",
-    "uptimeDay": "95.59%",
-    "uptimeWeek": "83.06%",
-    "uptimeMonth": "47.38%",
-    "uptimeYear": "83.00%",
+    "status": "up",
+    "uptime": "82.57%",
+    "uptimeDay": "33.08%",
+    "uptimeWeek": "74.13%",
+    "uptimeMonth": "46.47%",
+    "uptimeYear": "82.57%",
     "time": 790,
-    "timeDay": 290,
-    "timeWeek": 460,
-    "timeMonth": 373,
+    "timeDay": 362,
+    "timeWeek": 479,
+    "timeMonth": 390,
     "timeYear": 790,
     "dailyMinutesDown": {
       "2026-08-15": 1,
@@ -53,7 +53,8 @@
       "2026-12-07": 820,
       "2026-12-11": 43,
       "2026-12-10": 781,
-      "2026-12-13": 64
+      "2026-12-14": 116,
+      "2026-12-13": 848
     }
   },
   {
@@ -61,17 +62,17 @@
     "url": "https://plan.jenlihai.website/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/plan.jenlihai.website.ico",
     "slug": "api",
-    "status": "down",
-    "uptime": "83.22%",
-    "uptimeDay": "95.60%",
-    "uptimeWeek": "83.07%",
-    "uptimeMonth": "47.38%",
-    "uptimeYear": "83.22%",
-    "time": 596,
-    "timeDay": 271,
-    "timeWeek": 430,
-    "timeMonth": 367,
-    "timeYear": 596,
+    "status": "up",
+    "uptime": "82.79%",
+    "uptimeDay": "33.09%",
+    "uptimeWeek": "74.14%",
+    "uptimeMonth": "46.47%",
+    "uptimeYear": "82.79%",
+    "time": 597,
+    "timeDay": 365,
+    "timeWeek": 452,
+    "timeMonth": 383,
+    "timeYear": 597,
     "dailyMinutesDown": {
       "2026-08-22": 86,
       "2026-09-12": 188,
@@ -107,7 +108,8 @@
       "2026-12-07": 820,
       "2026-12-11": 43,
       "2026-12-10": 781,
-      "2026-12-13": 63
+      "2026-12-14": 116,
+      "2026-12-13": 848
     }
   },
   {
@@ -115,17 +117,17 @@
     "url": "https://auth.jenlihai.website/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/auth.jenlihai.website.ico",
     "slug": "登入",
-    "status": "down",
-    "uptime": "83.22%",
-    "uptimeDay": "95.62%",
-    "uptimeWeek": "83.07%",
-    "uptimeMonth": "47.39%",
-    "uptimeYear": "83.22%",
-    "time": 588,
-    "timeDay": 259,
-    "timeWeek": 438,
-    "timeMonth": 336,
-    "timeYear": 588,
+    "status": "up",
+    "uptime": "82.79%",
+    "uptimeDay": "33.10%",
+    "uptimeWeek": "74.14%",
+    "uptimeMonth": "46.47%",
+    "uptimeYear": "82.79%",
+    "time": 589,
+    "timeDay": 377,
+    "timeWeek": 464,
+    "timeMonth": 354,
+    "timeYear": 589,
     "dailyMinutesDown": {
       "2026-08-22": 86,
       "2026-09-12": 188,
@@ -161,7 +163,8 @@
       "2026-12-07": 820,
       "2026-12-11": 43,
       "2026-12-10": 780,
-      "2026-12-13": 63
+      "2026-12-14": 116,
+      "2026-12-13": 848
     }
   }
 ]
