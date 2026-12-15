@@ -4,17 +4,17 @@
     "url": "https://drafts.jenlihai.website/d/5c5fg2jasp2h",
     "icon": "https://icons.duckduckgo.com/ip3/drafts.jenlihai.website.ico",
     "slug": "讀取一份真實計畫",
-    "status": "down",
-    "uptime": "82.78%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "82.26%",
+    "status": "up",
+    "uptime": "82.69%",
+    "uptimeDay": "86.34%",
+    "uptimeWeek": "80.32%",
     "uptimeMonth": "51.28%",
-    "uptimeYear": "82.78%",
-    "time": 784,
-    "timeDay": 43,
-    "timeWeek": 423,
-    "timeMonth": 404,
-    "timeYear": 784,
+    "uptimeYear": "82.69%",
+    "time": 786,
+    "timeDay": 629,
+    "timeWeek": 502,
+    "timeMonth": 427,
+    "timeYear": 786,
     "dailyMinutesDown": {
       "2026-08-15": 1,
       "2026-08-22": 86,
@@ -55,7 +55,7 @@
       "2026-12-10": 781,
       "2026-12-14": 116,
       "2026-12-13": 848,
-      "2026-12-15": 1
+      "2026-12-15": 197
     }
   },
   {
@@ -63,17 +63,17 @@
     "url": "https://plan.jenlihai.website/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/plan.jenlihai.website.ico",
     "slug": "api",
-    "status": "down",
-    "uptime": "82.99%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "82.27%",
+    "status": "up",
+    "uptime": "82.90%",
+    "uptimeDay": "86.35%",
+    "uptimeWeek": "80.32%",
     "uptimeMonth": "51.28%",
-    "uptimeYear": "82.99%",
-    "time": 593,
-    "timeDay": 66,
-    "timeWeek": 380,
-    "timeMonth": 395,
-    "timeYear": 593,
+    "uptimeYear": "82.90%",
+    "time": 597,
+    "timeDay": 651,
+    "timeWeek": 466,
+    "timeMonth": 418,
+    "timeYear": 597,
     "dailyMinutesDown": {
       "2026-08-22": 86,
       "2026-09-12": 188,
@@ -111,7 +111,7 @@
       "2026-12-10": 781,
       "2026-12-14": 116,
       "2026-12-13": 848,
-      "2026-12-15": 0
+      "2026-12-15": 197
     }
   },
   {
@@ -119,17 +119,17 @@
     "url": "https://auth.jenlihai.website/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/auth.jenlihai.website.ico",
     "slug": "登入",
-    "status": "down",
-    "uptime": "83.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "82.27%",
+    "status": "up",
+    "uptime": "82.90%",
+    "uptimeDay": "86.37%",
+    "uptimeWeek": "80.33%",
     "uptimeMonth": "51.28%",
-    "uptimeYear": "83.00%",
-    "time": 586,
-    "timeDay": 124,
-    "timeWeek": 420,
-    "timeMonth": 370,
-    "timeYear": 586,
+    "uptimeYear": "82.90%",
+    "time": 592,
+    "timeDay": 794,
+    "timeWeek": 525,
+    "timeMonth": 400,
+    "timeYear": 592,
     "dailyMinutesDown": {
       "2026-08-22": 86,
       "2026-09-12": 188,
@@ -166,7 +166,8 @@
       "2026-12-11": 43,
       "2026-12-10": 780,
       "2026-12-14": 116,
-      "2026-12-13": 848
+      "2026-12-13": 848,
+      "2026-12-15": 196
     }
   }
 ]
