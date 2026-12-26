@@ -1,7 +1,7 @@
 url: https://plan.jenlihai.website/healthz
-status: up
-code: 200
-responseTime: 725
-lastUpdated: 2026-12-26T02:42:28.324Z
+status: down
+code: 530
+responseTime: 52
+lastUpdated: 2026-12-26T15:19:53.479Z
 startTime: 2026-08-15T17:11:32.864Z
 generator: Upptime <https://github.com/upptime/upptime>
